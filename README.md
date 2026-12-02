@@ -2,6 +2,9 @@
 description:
 Our project aims to help starter github users
 
+CONFLICT PRACTICE:
+
+SECTION:TIPS AND TRICKS
 PRACTICE TEST FOR CONFLICT:
 
 SECTION:TIPS AND TRICKS(-)
